@@ -1,0 +1,18 @@
+name=str(input("what is your name:"))
+daily_budget=int(input("what is your daily budget:"))
+food_expenses=int(input("how much is your food expenses:"))
+transport_expenses=int(input("how much is your transport expenses:"))
+shooping_expenses=int(input("how much is your shooping expenses:"))
+entertainment_expenses=int(input("how much is your entertainment expenses:"))
+other_expenses=int(input("how much is your other expenses:"))
+print("loading...")
+total_expenses=int(food_expenses+transport_expenses+shooping_expenses+entertainment_expenses+other_expenses)
+print("Total expenses:",total_expenses)
+remaining_expenses=daily_budget-total_expenses
+print(remaining_expenses)
+average_expenses=total_expenses/5
+print("average_expenses:",round(average_expenses,2))
+percentage_budget_spent=round((total_expenses/daily_budget)*100,2)
+print("percentage of budget spent:",percentage_budget_spent,"%")
+print("percentage of budget remaining",round((remaining_expenses/daily_budget)*100,2),"%")
+print(bool(remaining_expenses))

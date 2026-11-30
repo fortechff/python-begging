@@ -1,0 +1,22 @@
+a=(input("what is your name?"))
+product_1=input("product no.1:")
+product_2=input("product no.2:")
+product_3=input("product no.3:")
+price_product_1=(int(input("price of product no.1=")))
+price_product_2=(int(input("price of product no.2=")))
+price_product_3=(int(input("price of product no.3=")))
+quantity_product_1=(int(input("quantity of product no.1=")))
+quantity_product_2=(int(input("quantity of product no.2=")))
+quantity_product_3=(int(input("quantity of product no.3=")))
+print("individual product value:")
+individual_product_1=price_product_1*quantity_product_1
+individual_product_2=price_product_2*quantity_product_2
+individual_product_3=(price_product_3*quantity_product_3)
+print("product no. 1 =",individual_product_1,",product no. 2 =",individual_product_2,",product no. 3 =",individual_product_3)
+total_bill=int(individual_product_1+individual_product_2+individual_product_3)
+print("total bill-",total_bill)
+print("avarage-",(price_product_1+price_product_2+price_product_3)/3)
+gst=total_bill*18/100
+print("GST-",gst)
+print("products you bought:",quantity_product_1,product_1,",",quantity_product_2,product_2,",",quantity_product_3,product_3)
+print("final amount:",round(total_bill+gst))
