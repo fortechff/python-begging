@@ -1,21 +1,32 @@
-user_name=str(input("what is your name:"))
-pin=1345
 balance=5000
-enter_pin=int(input("enter pin:"))
-if enter_pin==pin:
-	print("Hello",user_name,"welcome to atm_sim_lol")
-	print("""1.withdraw money
-2.balance
-*type 1 to withdraw money or 2 to check your balance*""")
-	option=int(input("enter:"))
-	if option==2:
-		print("your account balance is",5000,"(₹)")
-	elif option==1:
+print("""Welcome to ATM 2.0
+
+1. Check Balance
+2. Deposit Money
+3. Withdraw Money
+4. Exit
+""")
+while True:
+	choose=int(input("choose:"))
+	if choose==1:
+		print("your balance is",balance,"(₹)")
+	elif choose==2:
+		deposit_amount=int(input("deposit amount:"))
+		if deposit_amount<=0:
+			print("invalid amount")
+		else:
+			balance=balance+deposit_amount
+			print("your new balance is",balance,"(₹)")
+	elif choose==3:
 		withdrawal=int(input("withdrawal amount:"))
-		if withdrawal<=0:print("Invalid amount")
-		elif withdrawal<=balance:
-			remaining_balance=balance-withdrawal
-			print("remaining balance:",remaining_balance)
-		else:print("Insufficient balance")			
-	else:print("invalid choice")
-else:print("inccorect pin")
+		if withdrawal>balance:
+			print("insuficient balance")
+		elif withdrawal<=0:
+				print("invalid amount")
+		else:
+			balance=balance-withdrawal
+			print("your new balance is",balance,"(₹)")
+	elif choose==4:
+		break
+	else:
+		print("invalid choice")
